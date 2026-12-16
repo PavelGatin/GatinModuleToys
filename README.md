@@ -10,10 +10,11 @@
 Процесс начинается с анализа предметной области, создания и подключения БД, после чего реализуется модуль авторизации с проверкой учетных данных и определением прав доступа (для гостя, клиента, менеджера или администратора). Далее алгоритм описывает разработку основного функционала: вывод каталога товаров для всех пользователей, добавление поиска, фильтрации и просмотра заказов для менеджеров, а также создание форм управления товарами и заказами для администраторов. Завершается процесс настройкой навигации, обработкой исключений, тестированием с исправлением найденных ошибок и выгрузкой готового кода, скрипта БД и документации в репозиторий.
 
 # Скриншоты работы программы
-<img width="1029" height="643" alt="image" src="https://github.com/user-attachments/assets/460d1ce7-21ed-4715-8745-320b80858830" />
-<img width="1029" height="643" alt="image" src="https://github.com/user-attachments/assets/71ae15e8-cd78-40fb-9ffa-bd281b1257e0" />
-<img width="1029" height="680" alt="image" src="https://github.com/user-attachments/assets/cfad24a5-f030-473d-a985-583f5ec76c84" />
-<img width="1029" height="643" alt="image" src="https://github.com/user-attachments/assets/9dd24dcb-54a1-4950-8726-7eaaa8238ba1" />
+<img width="1002" height="643" alt="image" src="https://github.com/user-attachments/assets/2221d5aa-df7d-44e9-9c5f-e1c216acff5f" />
+<img width="1002" height="643" alt="image" src="https://github.com/user-attachments/assets/bbe4a203-c0d7-4f8d-8dda-1f2ac8b61330" />
+<img width="1002" height="643" alt="image" src="https://github.com/user-attachments/assets/5b5766f2-a810-4ffa-9c25-55ef18a9c6e7" />
+<img width="1002" height="643" alt="image" src="https://github.com/user-attachments/assets/d2d34c03-dd68-4ab5-9f4b-96ce4d0ab82b" />
 
 # Тестовые сценарии
-<img width="807" height="548" alt="image" src="https://github.com/user-attachments/assets/af04d4aa-5b52-444f-9cca-c1706e786692" />
+<img width="978" height="675" alt="image" src="https://github.com/user-attachments/assets/f0f34aa8-33ea-429d-b535-a234762fa728" />
+
