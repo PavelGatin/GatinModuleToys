@@ -18,7 +18,7 @@
             <Setter Property="Padding" Value="8"/>
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsBigDiscount, Mode=OneWay}" Value="True">
-                    <Setter Property="Background" Value="#483D8B"/>
+                    <Setter Property="Background" Value="#FFDEAD"/>
                 </DataTrigger>
 
                 <DataTrigger Binding="{Binding IsNull, Mode=OneWay}" Value="True">

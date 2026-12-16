@@ -50,7 +50,7 @@ public partial class Product
             return Discounts.OrderByDescending(d => d.Id).FirstOrDefault()?.Discount1 ?? 0;
         }
     }
-    public bool IsBigDiscount => CurrentDiscount > 15;
+    public bool IsBigDiscount => CurrentDiscount > 17;
     public bool IsNull => TotalStock <= 0;
     public string PhotoPath => string.IsNullOrWhiteSpace(PhotoLink)
     ? "/Pictures/picture.png"
