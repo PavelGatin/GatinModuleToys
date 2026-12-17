@@ -58,8 +58,4 @@
     <Resource Include="Pictures\picture.png" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="DB\" />
-  </ItemGroup>
-
 </Project>
